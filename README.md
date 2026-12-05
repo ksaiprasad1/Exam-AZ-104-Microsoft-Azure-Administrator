@@ -1,15 +1,62 @@
 # Exam-AZ-104-Microsoft-Azure-Administrator
 Exam AZ-104: Microsoft Azure Administrator
-# Study Guide
+
+A new Practice Assessment experience is available on AI Skills Navigator that more closely aligns with the exam experience.
+
+To try it, SIGN IN to AI Skills Navigator at Microsoft Certified: Azure Administrator Associate.
+Launch the Practice Assessment.
+You can also take the legacy Practice Assessment on Microsoft Learn at https://aka.ms/AZ104-LearnPA. Please note that legacy Practice Assessments on Learn are no longer being updated. 
+
+We strongly recommend using the new experience.
+
 ## Purpose of this document
 
-This study guide is designed to help you prepare effectively for the exam. Inside, you’ll find a clear overview of the topics that may be covered, along with concise summaries and carefully selected resources to deepen your understanding. By focusing on these materials, you can streamline your study efforts, strengthen your grasp of key concepts, and build confidence as you get ready for exam day
+This study guide should help you understand what to expect on the exam and includes a summary of the topics the exam might cover and links to additional resources. The information and materials in this document should help you focus your studies as you prepare for the exam.
 
-## Skills measured as of April 18, 2025
+## Skills measured as of April 17, 2026
+
+### Audience profile
+
+As a candidate for this exam, you should have subject matter expertise in implementing, managing, and monitoring an organization’s Microsoft Azure environment, including virtual networks, storage, compute, identity, security, and governance.
+
+As an Azure administrator, you often serve as part of a larger team dedicated to implementing an organization's cloud infrastructure. You also coordinate with other roles to deliver Azure networking, security, database, application development, and DevOps solutions.
+
+### You should be familiar with:
+
+Operating systems
+
+Networking
+
+Servers
+
+Virtualization
+
+In addition, you should have experience with:
+
+PowerShell
+
+Azure CLI
+
+The Azure portal
+
+Azure Resource Manager templates or Bicep files
+
+Microsoft Entra ID
+
+## Skills at a glance
+Manage Azure identities and governance (20–25%)
+
+Implement and manage storage (15–20%)
+
+Deploy and manage Azure compute resources (20–25%)
+
+Implement and manage virtual networking (15–20%)
+
+Monitor and maintain Azure resources (10–15%)
 
 ## Manage Azure identities and governance (20–25%)
 
-Manage Microsoft Entra users and groups
+### Manage Microsoft Entra users and groups
 Create users and groups
 
 Manage user and group properties
@@ -20,14 +67,14 @@ Manage external users
 
 Configure self-service password reset (SSPR)
 
-Manage access to Azure resources
+### Manage access to Azure resources
 Manage built-in Azure roles
 
 Assign roles at different scopes
 
 Interpret access assignments
 
-Manage Azure subscriptions and governance
+### Manage Azure subscriptions and governance
 Implement and manage Azure Policy
 
 Configure resource locks
@@ -43,7 +90,9 @@ Manage costs by using alerts, budgets, and Azure Advisor recommendations
 Configure management groups
 
 ## Implement and manage storage (15–20%)
-Configure access to storage
+
+### Configure access to storage
+
 Configure Azure Storage firewalls and virtual networks
 
 Create and use shared access signature (SAS) tokens
@@ -54,7 +103,8 @@ Manage access keys
 
 Configure identity-based access for Azure Files
 
-Configure and manage storage accounts
+### Configure and manage storage accounts
+
 Create and configure storage accounts
 
 Configure Azure Storage redundancy
@@ -65,10 +115,11 @@ Configure storage account encryption
 
 Manage data by using Azure Storage Explorer and AzCopy
 
-Configure Azure Files and Azure Blob Storage
-Create and configure a file share in Azure Storage
+### Configure Azure Files and Azure Blob Storage
 
-Create and configure a container in Blob Storage
+Create and configure a file share in Azure Files
+
+Create and configure a container in Azure Blob Storage
 
 Configure storage tiers
 
@@ -82,7 +133,7 @@ Configure blob versioning
 
 ## Deploy and manage Azure compute resources (20–25%)
 
-Automate deployment of resources by using Azure Resource Manager (ARM) templates or Bicep files
+### Automate deployment of resources by using Azure Resource Manager (ARM) templates or Bicep files
 Interpret an Azure Resource Manager template or a Bicep file
 
 Modify an existing Azure Resource Manager template
@@ -93,10 +144,11 @@ Deploy resources by using an Azure Resource Manager template or a Bicep file
 
 Export a deployment as an Azure Resource Manager template or convert an Azure Resource Manager template to a Bicep file
 
-Create and configure virtual machines
+### Create and configure virtual machines
+
 Create a virtual machine
 
-Configure Azure Disk Encryption
+Configure encryption at host for Azure virtual machines
 
 Move a virtual machine to another resource group, subscription, or region
 
@@ -108,8 +160,9 @@ Deploy virtual machines to availability zones and availability sets
 
 Deploy and configure an Azure Virtual Machine Scale Sets
 
-Provision and manage containers in the Azure portal
-Create and manage an Azure container registry
+### Provision and manage containers in the Azure portal
+
+Create and manage an Azure Container Registry
 
 Provision a container by using Azure Container Instances
 
@@ -117,7 +170,7 @@ Provision a container by using Azure Container Apps
 
 Manage sizing and scaling for containers, including Azure Container Instances and Azure Container Apps
 
-Create and configure Azure App Service
+### Create and configure Azure App Service
 Provision an App Service plan
 
 Configure scaling for an App Service plan
@@ -134,19 +187,19 @@ Configure networking settings for an App Service
 
 Configure deployment slots for an App Service
 
-Implement and manage virtual networking (15–20%)
-Configure and manage virtual networks in Azure
+## Implement and manage virtual networking (15–20%)
+### Configure and manage virtual networks in Azure
 Create and configure virtual networks and subnets
 
 Create and configure virtual network peering
 
 Configure public IP addresses
 
-Configure user-defined network routes
+Configure user-defined routes
 
 Troubleshoot network connectivity
 
-Configure secure access to virtual networks
+### Configure secure access to virtual networks
 Create and configure network security groups (NSGs) and application security groups
 
 Evaluate effective security rules in NSGs
@@ -157,7 +210,7 @@ Configure service endpoints for Azure platform as a service (PaaS)
 
 Configure private endpoints for Azure PaaS
 
-Configure name resolution and load balancing
+### Configure name resolution and load balancing
 Configure Azure DNS
 
 Configure an internal or public load balancer
@@ -165,8 +218,7 @@ Configure an internal or public load balancer
 Troubleshoot load balancing
 
 ## Monitor and maintain Azure resources (10–15%)
-
-Monitor resources in Azure
+## Monitor resources in Azure
 Interpret metrics in Azure Monitor
 
 Configure log settings in Azure Monitor
@@ -177,9 +229,9 @@ Set up alert rules, action groups, and alert processing rules in Azure Monitor
 
 Configure and interpret monitoring of virtual machines, storage accounts, and networks by using Azure Monitor Insights
 
-Use Azure Network Watcher and Connection Monitor
+Use Azure Network Watcher and Connection monitor
 
-Implement backup and recovery
+## Implement backup and recovery
 Create a Recovery Services vault
 
 Create an Azure Backup vault
